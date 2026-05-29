@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_cdltd_loaner_req.user" name="x_cdltd_loaner_req.user">dd1e9efe7c4103107f4462870eb2754c</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-28 06:49:08</sys_created_on>
+        <sys_id>f61e9efe7c4103107f4462870eb27552</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>dd1e9efe7c4103107f4462870eb2754c</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_req">4cac56be7c4103107f4462870eb275a2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">4cac56be7c4103107f4462870eb275a2</sys_scope>
+        <sys_update_name>sys_embedded_help_role_f61e9efe7c4103107f4462870eb27552</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:49:08</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
